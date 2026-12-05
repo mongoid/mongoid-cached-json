@@ -1,6 +1,7 @@
 ### 1.7.2 (Next)
 
 * [#47](https://github.com/mongoid/mongoid-cached-json/pull/47): Test with Dalli 5 and measure coverage with SimpleCov 1.x on Ruby 3.3 and newer - [@dblock](https://github.com/dblock).
+* [#48](https://github.com/mongoid/mongoid-cached-json/pull/48): Upgrade actions/checkout to v7 in the test workflow - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 1.7.1 (2026/11/24)
